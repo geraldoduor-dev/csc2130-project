@@ -23,7 +23,7 @@
             <a href="expenses.html">Expenses</a>
             <a href="product.html">Products & Stock</a>
             <a href="D&C.html">D and C
-            <a href="#">Reports</a>
+            <a href="contactmain.html">Contact us</a>
             <a href="#">Settings</a>
         </nav>
     
@@ -34,10 +34,10 @@
     <main class="main-content">
 
     <header class="topbar">
-      <input type="search" id="productSearch" placeholder="Search products by name..." >
+      <input type="text" id="productSearch" placeholder="Search products by name..." >
       
       <div class="user-profile">
-        john doe
+        <p id="user"></p>
       </div>
     </header>
 
@@ -64,59 +64,59 @@
                 <div class="product-grid">
 
                   <div class="product-card" id="milk">
-                    <img src="image/milk.png" alt="Milk">
-                    <H4>Milk 500ml</H4>
+                    <!--<img src="image/milk.png" alt="Milk">-->
+                    <H4 class="product">Milk 500ml</H4>
                     <p>KES 65</p>
-                    <button>+</button>
+                    <button class="add-to-cart" data-id="1">+</button>
                   </div>
 
                                     <div class="product-card">
-                    <img src="image/milk.png" alt="Milk">
-                    <H4>Milk 500ml</H4>
+                     <!--<img src="image/milk.png" alt="Milk">-->
+                    <H4 class="product">bread</H4>
                     <p>KES 65</p>
-                    <button>+</button>
+                    <button class="add-to-cart" data-id="2">+</button>
                   </div>
 
                                     <div class="product-card">
-                    <img src="image/milk.png" alt="Milk">
-                    <H4>Milk 500ml</H4>
+                     <!--<img src="image/milk.png" alt="Milk">-->
+                    <H4 class="product">sugar</H4>
                     <p>KES 65</p>
-                    <button>+</button>
+                    <button class="add-to-cart" data-id="3">+</button>
                   </div>
 
                                     <div class="product-card">
-                    <img src="image/milk.png" alt="Milk">
-                    <H4>Milk 500ml</H4>
+                     <!--<img src="image/milk.png" alt="Milk">-->
+                    <H4 class="product">wheat flour</H4>
                     <p>KES 65</p>
-                    <button>+</button>
+                    <button class="add-to-cart" data-id="4">+</button>
                   </div>
 
                                     <div class="product-card">
-                    <img src="image/milk.png" alt="Milk">
-                    <H4>Milk 500ml</H4>
+                     <!--<img src="image/milk.png" alt="Milk">-->
+                    <H4 class="product">soap</H4>
                     <p>KES 65</p>
-                    <button>+</button>
+                    <button class="add-to-cart" data-id="5">+</button>
                   </div>
 
                                     <div class="product-card">
-                    <img src="image/milk.png" alt="Milk">
-                    <H4>Milk 500ml</H4>
+                     <!--<img src="image/milk.png" alt="Milk">-->
+                    <H4 class="product">sugar 1kg</H4>
                     <p>KES 65</p>
-                    <button>+</button>
+                    <button class="add-to-cart" data-id="6">+</button>
                   </div>
 
                                     <div class="product-card">
-                    <img src="image/milk.png" alt="Milk">
-                    <H4>Milk 500ml</H4>
+                     <!--<img src="image/milk.png" alt="Milk">-->
+                    <H4 class="product">art</H4>
                     <p>KES 65</p>
-                    <button>+</button>
+                    <button class="add-to-cart" data-id="7">+</button>
                   </div>
 
                                     <div class="product-card">
-                    <img src="image/milk.png" alt="Milk">
-                    <H4>Milk 500ml</H4>
+                     <!--<img src="image/milk.png" alt="Milk">-->
+                    <H4 class="product">paint</H4>
                     <p>KES 65</p>
-                    <button>+</button>
+                    <button class="add-to-cart" data-id="8">+</button>
                   </div>
                 </div>
                </div>
@@ -127,7 +127,7 @@
 <hr>
 
             <!--place the customers products here using javascript-->
-
+<div id="cart-items"></div>
 <br>
 <br>
 <br>
@@ -140,8 +140,8 @@
 
                      <div class="customer-select">
                        <div class="cart-summary">
-                        <P>subtotal: KES0</P>
-                        <h2>Total KES0</h2>
+                        <P>subtotal: KES<span id ="subTotal">o</span></P>
+                        <h2>Total: KES <span id="total">0</span></h2>
 
                         <button class="charge-btn">
                           Charge KES 0
