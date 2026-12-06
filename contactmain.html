@@ -1,11 +1,300 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>contact us</title>
+
+    <title>Contact Us | Biashara OS</title>
+
+    <link rel="stylesheet" href="css/contact.css">
 </head>
+
 <body>
-    
+
+<div class="app-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <h1>Biashara OS</h1>
+        </div>
+
+        <nav>
+            <a href="sale.html">Sell</a>
+            <a href="expenses.html">Expenses</a>
+            <a href="product.html">Products & Stock</a>
+            <a href="D&C.html">D and C</a>
+            <a href="contact.html" class="active">Contact us</a>
+            <a href="#">Settings</a>
+        </nav>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOP BAR -->
+        <header class="topbar">
+
+            <div>
+                <h2>Contact Us</h2>
+                <p>Get in touch with the Biashara OS developer</p>
+            </div>
+
+            <div class="user-profile">
+                John Doe
+            </div>
+
+        </header>
+
+
+        <!-- PAGE CONTENT -->
+        <div class="contact-container">
+
+
+            <!-- DEVELOPER INFORMATION -->
+            <section class="developer-section">
+
+                <div class="section-title">
+                    <h2>Developer Information</h2>
+                    <p>Contact us for assistance, questions or support.</p>
+                </div>
+
+
+                <div class="contact-cards">
+
+                    <div class="contact-card">
+
+                        <div class="contact-icon">✉</div>
+
+                        <h3>Email Address</h3>
+
+                        <p>geraldomondi623@gmail.com</p>
+
+                        <a href="mailto:geraldomondi623@gmail.com">
+                            Send Email
+                        </a>
+
+                    </div>
+
+
+                    <div class="contact-card">
+
+                        <div class="contact-icon">☎</div>
+
+                        <h3>Phone Number</h3>
+
+                        <p>+254 796 073 969</p>
+
+                        <a href="tel:+25476073969">
+                            Call Developer
+                        </a>
+
+                    </div>
+
+
+                    <div class="contact-card">
+
+                        <div class="contact-icon">📍</div>
+
+                        <h3>Office Location</h3>
+
+                        <p>Kibabii University, Bungoma</p>
+
+                        <a href="#office-map">
+                            View Location
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- FEEDBACK FORM -->
+            <section class="feedback-section">
+
+                <div class="section-title">
+
+                    <h2>Send Feedback or Report an Error</h2>
+
+                    <p>
+                        Help us improve Biashara OS by sharing
+                        your comments, suggestions or problems.
+                    </p>
+
+                </div>
+
+
+                <form id="feedbackForm">
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+
+                            <label for="fullName">Your Name</label>
+
+                            <input
+                                type="text"
+                                id="fullName"
+                                name="fullName"
+                                placeholder="Enter your full name"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="contactDetails">
+                                Phone Number or Email
+                            </label>
+
+                            <input
+                                type="text"
+                                id="contactDetails"
+                                name="contactDetails"
+                                placeholder="Enter your phone or email"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="errorType">
+                            Type of Feedback / Error
+                        </label>
+
+                        <select id="errorType" name="errorType" required>
+
+                            <option value="">Select an option</option>
+
+                            <option value="Bug / Technical Error">
+                                Bug / Technical Error
+                            </option>
+
+                            <option value="Login Problem">
+                                Login Problem
+                            </option>
+
+                            <option value="Payment Problem">
+                                Payment Problem
+                            </option>
+
+                            <option value="Display Problem">
+                                Display Problem
+                            </option>
+
+                            <option value="Feature Suggestion">
+                                Feature Suggestion
+                            </option>
+
+                            <option value="General Comment">
+                                General Comment
+                            </option>
+
+                            <option value="Other">
+                                Other
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="description">
+                            Description
+                        </label>
+
+                        <textarea
+                            id="description"
+                            name="description"
+                            rows="6"
+                            placeholder="Describe your problem or comment in detail..."
+                            required
+                        ></textarea>
+
+                    </div>
+
+
+                    <div id="formMessage" role="status" aria-live="polite"></div>
+
+
+                    <button type="submit" class="submit-btn">
+                        Submit Feedback
+                    </button>
+
+                </form>
+
+            </section>
+
+
+
+            <!-- OFFICE MAP -->
+            <section class="map-section" id="office-map">
+
+                <div class="section-title">
+
+                    <h2>Developer Office Location</h2>
+
+                    <p>
+                        Kibabii University, Bungoma County, Kenya.
+                    </p>
+
+                </div>
+
+
+                <div class="map-container">
+
+                    <iframe
+                        src="https://maps.google.com/maps?q=Kibabii%20University%2C%20Bungoma%2C%20Kenya&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                        width="100%"
+                        height="400"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+
+                </div>
+
+
+                <div class="office-address">
+
+                    <h3>Our Location</h3>
+
+                    <p>
+                        Kibabii University,
+                        Off Bungoma-Chwele Road,
+                        P.O. Box 1699-50200,
+                        Bungoma, Kenya.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<script src="js/contact.js"></script>
+
 </body>
 </html>

@@ -9,6 +9,7 @@
 <body>
     <body>
   <!--main-->
+  <div id="newPage"></div>
   <div class="app-layout">
 
     <!--side bar-->
@@ -34,8 +35,8 @@
     <header class="topbar">
       <input type="search" id="productSearch" placeholder="Search products by name..." >
       
-      <div class="user-profile">
-        john doe
+      <div id="user">
+        
       </div>
     </header>
 
@@ -50,7 +51,7 @@
             <p>Tap a product to add it to the cart</p>
 <br>
             <button  class="new_expense" id="expenseNew">
-                <p>Select here to create a new expense</p>
+                Select here to create a new expense
             </button>
           </div>
         </div>
@@ -66,31 +67,31 @@
                 <div class="product-grid">
 
                   <div class="product-card">
-                    <img src="image/milk.png" alt="Store">
+                    <!--<img src="image/milk.png" alt="Water">-->
                     <H4>Rent</H4>
                     <p>KES 6500</p>
-                    <button>+</button>
+                    <button class="add-to-cart" data-id="1">+</button>
                   </div>
 
                                     <div class="product-card">
-                    <img src="image/milk.png" alt="Water">
+                    <!--<img src="image/milk.png" alt="Water">-->
                     <H4>Water</H4>
                     <p>KES 700</p>
-                    <button>+</button>
+                    <button class="add-to-cart" data-id="2">+</button>
                   </div>
 
                                     <div class="product-card">
-                    <img src="image/milk.png" alt="Electricity">
+                    <!--<img src="image/milk.png" alt="Water">-->
                     <H4>Electricity</H4>
                     <p>KES 2000</p>
-                    <button>+</button>
+                    <button class="add-to-cart" data-id="3">+</button>
                   </div>
 
                                     <div class="product-card">
-                    <img src="image/milk.png" alt="Garbage">
+                    <!--<img src="image/milk.png" alt="Water">-->
                     <H4>Garbage collection</H4>
                     <p>KES 300</p>
-                    <button>+</button>
+                    <button class="add-to-cart" data-id="4">+</button>
                   </div>
 
                   
@@ -98,17 +99,17 @@
                     
 
                                     <div class="product-card">
-                    <img src="image/milk.png" alt="Labor">
+                    <!--<img src="image/milk.png" alt="Water">-->
                     <H4>Labor cost</H4>
                     <p>KES 4000</p>
-                    <button>+</button>
+                    <button class="add-to-cart" data-id="5">+</button>
                   </div>
 
                                     <div class="product-card">
-                    <img src="image/milk.png" alt="Stock">
+                <!--<img src="image/milk.png" alt="Water">-->
                     <H4>Stock and products</H4>
                     <a href="product.html">Go here to record</a>
-                    <button>+</button>
+                    <button class="add-to-cart" data-id="6">+</button>
                   </div>
                   <br>
                   <br>
@@ -136,7 +137,7 @@
 <hr>
 
             <!--place the customers products here using javascript-->
-
+<div id="cartItemsExpenses"></div>
 <br>
 <br>
 <br>
@@ -149,8 +150,8 @@
 
                      <div class="customer-select">
                        <div class="cart-summary">
-                        <P>subtotal: KES0</P>
-                        <h2>Total KES0</h2>
+                        <P id="subTotalExpense">subtotal: KES0</P>
+                        <h2> Total:KES <span id="totalExpense"></span></h2>
 
                         <button class="charge-btn">
                           You Paid KES 0
@@ -191,8 +192,49 @@
       popupForm.style.display="none";
       console.log("button clicked");
     })
- 
+
+    const addButton = document.getElementById("add");
+
+        addButton.addEventListener("click", function() {
+
+            // Get input values
+            const name = document.getElementById("expense").value.trim();
+
+            const amount = Number(
+                document.getElementById("amount").value
+            );
+
+            // Validate inputs
+            if (
+                name === "" ||
+                !Number.isSafeInteger(amount) ||
+                amount <= 0
+            ) {
+
+                alert("Please enter a valid expense name and amount.");
+
+                return;
+            }
+
+            // Create expense object
+            const customExpense = {
+                id: Date.now(),
+                name: name,
+                price: amount
+            };
+
+            // Add expense to expenses array
+            expenses.push(customExpense);
+
+            // Automatically add expense to cart
+            addExpenseToCart(customExpense);
+
+            // Close popup
+            popup.remove();
+
+        });
     
   </script>
+  <script src="js/expense.js"></script>
 </body>
 </html>

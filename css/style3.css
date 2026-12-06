@@ -353,3 +353,44 @@ button {
     min-width: 0;
     min-height: 0;
     }
+
+
+.product-table-container {
+    width: 100%;
+    overflow-x: auto;
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.product-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.product-table th {
+    background: #f3f4f6;
+    padding: 14px;
+    color: #333;
+    font-size: 14px;
+}
+
+.product-table td {
+    padding: 14px;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+.product-table tr:hover {
+    background: #f9fafb;
+}
+
+.add-product-btn {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 7px 14px;
+    border-radius: 5px;
+    cursor: pointer;
+}

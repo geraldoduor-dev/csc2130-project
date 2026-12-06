@@ -35,15 +35,7 @@ function updateTotal(){
   document.getElementById("total").textContent = total;
 }
 
-//contoling the quantity input
-/*const quantityInput = document.getElementById("quantity");
-quantityInput.addEventListener("input", () => {
-    
-  let quantity = number(this.value);
-  if(quantity <1 || ! Number.isInteger(quantity)){
-    return;
-  }
-});*/
+
 
 //object to represent product
 
@@ -139,3 +131,5 @@ document.getElementById("cart-items").addEventListener("click", function(event){
    }
    displayCart();
 });
+
+
